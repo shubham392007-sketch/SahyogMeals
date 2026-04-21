@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact SahyogMeals - Register as a restaurant or partner as an NGO to start redistributing surplus food">
+  
+  <title>Contact SahyogMeals - Partner With Us</title>
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/navbar.css">
+  <link rel="stylesheet" href="assets/css/footer.css">
+  <link rel="stylesheet" href="assets/css/sections.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/decorative.css">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' font-weight='bold' fill='%232F6F4E'>S</text></svg>">
+</head>
+<body>
+
+<!-- ========== NAVIGATION ========== -->
+<header>
+  <nav>
+    <a href="index.html" class="logo">
+      <span class="logo-icon">�</span>
+      SahyogMeals
+    </a>
+    
+    <ul class="nav-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="impact.html">Impact</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    
+    <div class="nav-cta">
+      <button class="btn btn-secondary" onclick="location.href='contact.html'">Partner With Us</button>
+    </div>
+    
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+</header>
+
+<!-- ========== HERO ========== -->
+<section class="section-white">
+  <div class="container">
+    <div style="padding: 4rem 0; text-align: center;">
+      <h1>Let's Change Things Together</h1>
+      <p style="font-size: 1.2rem; max-width: 700px; margin: 1rem auto;">Whether you're a restaurant with surplus food or an NGO ready to distribute, we're here to connect you with impact.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CONTACT FORMS ========== -->
+<section class="section-light">
+  <div class="container">
+    <div class="grid grid-2" style="gap: 3rem; align-items: stretch;">
+      
+      <!-- RESTAURANT FORM -->
+      <div class="card fade-in fade-in-1">
+        <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+          <div class="form-icon-container">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+            </svg>
+          </div>
+          <h3 style="margin: 0;">Register as Restaurant</h3>
+        </div>
+        <p style="margin-bottom: 1.5rem;">List your surplus food and connect instantly with NGOs ready to distribute it.</p>
+        
+        <form id="restaurant-form">
+          <div class="form-group">
+            <label for="rest-name">Restaurant Name *</label>
+            <input type="text" id="rest-name" name="restaurant_name" placeholder="Your restaurant name" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="rest-owner">Owner/Manager Name *</label>
+            <input type="text" id="rest-owner" name="owner_name" placeholder="Your full name" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="rest-email">Email Address *</label>
+            <input type="email" id="rest-email" name="email" placeholder="your@email.com" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="rest-phone">Phone Number</label>
+            <input type="tel" id="rest-phone" name="phone" placeholder="+91 XXXXX XXXXX">
+          </div>
+          
+          <div class="form-group">
+            <label for="rest-city">City *</label>
+            <select id="rest-city" name="city" required>
+              <option value="">Select a city</option>
+              <option value="Mumbai">Mumbai</option>
+              <option value="Delhi">Delhi</option>
+              <option value="Bangalore">Bangalore</option>
+              <option value="Hyderabad">Hyderabad</option>
+              <option value="Pune">Pune</option>
+              <option value="Kolkata">Kolkata</option>
+              <option value="Chennai">Chennai</option>
+              <option value="Ahmedabad">Ahmedabad</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label for="rest-daily-waste">Estimated Daily Surplus (kg) *</label>
+            <input type="number" id="rest-daily-waste" name="daily_surplus" placeholder="e.g., 50" min="0" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="rest-message">Additional Information</label>
+            <textarea id="rest-message" name="message" placeholder="Tell us about your restaurant, meals you typically have surplus, or any special requirements..."></textarea>
+          </div>
+          
+          <button type="submit" class="btn" style="width: 100%;">Register Now</button>
+        </form>
+      </div>
+      
+      <!-- NGO FORM -->
+      <div class="card fade-in fade-in-2">
+        <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+          <div class="form-icon-container">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M15 9c-1.105 0-2-0.895-2-2s0.895-2 2-2 2 0.895 2 2-0.895 2-2 2zm4 8l-2.5-2.5c-0.55-0.55-1.37-0.88-2.28-0.88h-0.92l-3.03 3.03c-0.99 0.99-0.99 2.6 0 3.59 0.99 0.99 2.6 0.99 3.59 0l3.63-3.63c0.78-0.78 1.22-1.84 1.22-2.96 0-1.12-0.44-2.18-1.22-2.96l-3.03-3.03v-0.92c0-0.91-0.33-1.73-0.88-2.28L9 3c-0.55-0.55-1.37-0.88-2.28-0.88h-1.35C4.5 2.12 4 2.62 4 3.23v1.35c0 0.91-0.33 1.73-0.88 2.28L0 10.5v4.5h4v6h12v-6h4v-4l-1-1z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+            </svg>
+          </div>
+          <h3 style="margin: 0;">Partner as NGO</h3>
+        </div>
+        <p style="margin-bottom: 1.5rem;">Get connected with restaurants and start receiving surplus food for distribution in your community.</p>
+        
+        <form id="ngo-form">
+          <div class="form-group">
+            <label for="ngo-name">Organization Name *</label>
+            <input type="text" id="ngo-name" name="organization_name" placeholder="Your NGO/organization name" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="ngo-contact">Contact Person *</label>
+            <input type="text" id="ngo-contact" name="contact_person" placeholder="Your full name" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="ngo-email">Email Address *</label>
+            <input type="email" id="ngo-email" name="email" placeholder="your@ngo.org" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="ngo-phone">Phone Number</label>
+            <input type="tel" id="ngo-phone" name="phone" placeholder="+91 XXXXX XXXXX">
+          </div>
+          
+          <div class="form-group">
+            <label for="ngo-city">City *</label>
+            <select id="ngo-city" name="city" required>
+              <option value="">Select a city</option>
+              <option value="Mumbai">Mumbai</option>
+              <option value="Delhi">Delhi</option>
+              <option value="Bangalore">Bangalore</option>
+              <option value="Hyderabad">Hyderabad</option>
+              <option value="Pune">Pune</option>
+              <option value="Kolkata">Kolkata</option>
+              <option value="Chennai">Chennai</option>
+              <option value="Ahmedabad">Ahmedabad</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label for="ngo-beneficiaries">People Served Daily *</label>
+            <input type="number" id="ngo-beneficiaries" name="beneficiaries" placeholder="e.g., 100" min="0" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="ngo-message">Organization Mission & Details</label>
+            <textarea id="ngo-message" name="message" placeholder="Tell us about your organization, who you serve, and how SahyogMeals can help..."></textarea>
+          </div>
+          
+          <button type="submit" class="btn" style="width: 100%;">Apply Now</button>
+        </form>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<!-- ========== OTHER INQUIRIES ========== -->
+<section class="section-white">
+  <div class="container">
+    <div class="section-intro fade-in fade-in-1">
+      <h2>Other Inquiries</h2>
+      <p>Investor, media, partnership, or general questions?</p>
+    </div>
+    
+    <div style="max-width: 600px; margin: 0 auto;" class="fade-in fade-in-2">
+      <div class="card">
+        <form id="contact-form">
+          <div class="form-group">
+            <label for="gen-name">Full Name *</label>
+            <input type="text" id="gen-name" name="name" placeholder="Your full name" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="gen-email">Email Address *</label>
+            <input type="email" id="gen-email" name="email" placeholder="your@email.com" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="gen-category">Inquiry Type *</label>
+            <select id="gen-category" name="category" required>
+              <option value="">Select category</option>
+              <option value="Investment">Investment Inquiry</option>
+              <option value="Media">Media & Press</option>
+              <option value="Corporate">Corporate Partnership</option>
+              <option value="General">General Question</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label for="gen-message">Message *</label>
+            <textarea id="gen-message" name="message" placeholder="Tell us how we can help..." required></textarea>
+          </div>
+          
+          <button type="submit" class="btn" style="width: 100%;">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FAQ ========== -->
+<section class="section-light">
+  <div class="container">
+    <div class="section-intro fade-in fade-in-1">
+      <h2>Frequently Asked Questions</h2>
+      <p>What you need to know</p>
+    </div>
+    
+    <div class="grid grid-2 fade-in fade-in-2" style="gap: 2rem;">
+      
+      <div class="card">
+        <h3>How quickly can we list our surplus food?</h3>
+        <p>Registration to first listing takes 5 minutes. You can list food through our mobile app or web dashboard in real time.</p>
+      </div>
+      
+      <div class="card">
+        <h3>Is there a cost to using SahyogMeals?</h3>
+        <p>We operate on a freemium model. Basic features are free. Premium analytics and priority matching have a small fee that turns into tax deductions.</p>
+      </div>
+      
+      <div class="card">
+        <h3>How do you ensure food safety?</h3>
+        <p>Every transaction is verified with photos, temperature logs, and expiry dates. Our team follows all FSSAI regulations. We maintain 100% food safety compliance.</p>
+      </div>
+      
+      <div class="card">
+        <h3>Can we track what happens to our donated food?</h3>
+        <p>Absolutely. Our blockchain-verified dashboard shows exactly which community received your food and what impact it created.</p>
+      </div>
+      
+      <div class="card">
+        <h3>What if we have pickups scheduled but need to cancel?</h3>
+        <p>You can update or cancel anytime through the app. Our system will auto-match your food with other nearby NGOs to minimize waste.</p>
+      </div>
+      
+      <div class="card">
+        <h3>How do we get tax benefits for our donations?</h3>
+        <p>SahyogMeals issues GST invoices for all donations. Check with your accountant for Section 80(G) benefits under relevant tax codes.</p>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<!-- ========== CLOSING CTA ========== -->
+<section class="section-green">
+  <div class="container text-center">
+    <div class="fade-in fade-in-1">
+      <h2>Ready to Make an Impact?</h2>
+      <p style="font-size: 1.1rem; margin-bottom: 2rem;">Fill out the form above, and our team will reach out within 24 hours to get you set up.</p>
+      <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+        <button class="btn" style="background-color: var(--white); color: var(--primary-green);" onclick="document.getElementById('restaurant-form').scrollIntoView({behavior: 'smooth'})">Register Restaurant</button>
+        <button class="btn" style="background-color: var(--white); color: var(--primary-green);" onclick="document.getElementById('ngo-form').scrollIntoView({behavior: 'smooth'})">Apply as NGO</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CONTACT INFO ========== -->
+<section class="section-white">
+  <div class="container">
+    <div class="text-center fade-in fade-in-1">
+      <h2>Get In Touch</h2>
+      <p style="font-size: 1.1rem; margin-bottom: 2rem;">Can't find what you're looking for? Reach out directly.</p>
+    </div>
+    
+    <div class="grid grid-3 fade-in fade-in-2" style="gap: 2rem; max-width: 800px; margin: 0 auto;">
+      
+      <div class="card text-center">
+        <div style="font-size: 2.5rem; margin-bottom: 1rem;">✉️</div>
+        <h3>Email</h3>
+        <p><a href="mailto:partners@sahyogmeals.io" style="color: var(--primary-green); font-weight: 600;">partners@sahyogmeals.io</a></p>
+        <p style="font-size: 0.9rem; color: var(--muted-text);">For partnerships and general inquiries</p>
+      </div>
+      
+      <div class="card text-center">
+        <div style="font-size: 2.5rem; margin-bottom: 1rem;">📞</div>
+        <h3>Phone</h3>
+        <p><a href="tel:+919876543210" style="color: var(--primary-green); font-weight: 600;">+91 9876 543 210</a></p>
+        <p style="font-size: 0.9rem; color: var(--muted-text);">Mon-Fri, 10 AM - 6 PM IST</p>
+      </div>
+      
+      <div class="card text-center">
+        <div style="font-size: 2.5rem; margin-bottom: 1rem;">📍</div>
+        <h3>Location</h3>
+        <p style="color: var(--dark-text); font-weight: 600;">Mumbai, India</p>
+        <p style="font-size: 0.9rem; color: var(--muted-text);">Expanding globally</p>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer>
+  <div class="footer-content">
+    <div class="footer-grid">
+      <div class="footer-section">
+        <h4>SahyogMeals</h4>
+        <p>Connecting surplus food to NGOs in real time. Reducing delay. Tracking impact. Creating transparency.</p>
+        <div class="social-links">
+          <a href="#" title="Twitter">𝕏</a>
+          <a href="#" title="LinkedIn">in</a>
+          <a href="#" title="Instagram">📷</a>
+          <a href="#" title="Facebook">f</a>
+        </div>
+      </div>
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="impact.html">Our Impact</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>For Partners</h4>
+        <ul>
+          <li><a href="contact.html">Join as Restaurant</a></li>
+          <li><a href="contact.html">Partner as NGO</a></li>
+          <li><a href="#">Become an Investor</a></li>
+          <li><a href="#">Corporate Partnerships</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#">Food Safety Guide</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Support</a></li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Policy</a>
+        <a href="#">Accessibility</a>
+      </div>
+      <div class="footer-copyright">
+        <p>&copy; 2024 SahyogMeals. All rights reserved. | Building a world without hunger and waste.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Scripts -->
+<script src="assets/js/main.js"></script>
+<script src="assets/js/counter.js"></script>
+<script src="assets/js/scroll.js"></script>
+<script src="assets/js/form.js"></script>
+
+</body>
+</html>
